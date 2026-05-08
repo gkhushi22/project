@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - FoodieHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">🍽 FoodieHub</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="cart.html">Cart 🛒</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Your Cart 🛒</h1>
+    <p>Review your order</p>
+  </section>
+
+  <section class="cart-wrapper">
+    <div id="cartItems"></div>
+    <div class="cart-summary">
+      <h2>Total: ₹<span id="cartTotal">0</span></h2>
+      <button id="checkoutBtn" class="primary-btn">Place Order</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
